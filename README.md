@@ -6,6 +6,7 @@ Guía de supervivencia Vanilla++ en español. Encontrarás recetas ilustradas, c
 
 ## Una noche en el Valle
 
+- [Un paseo por el lobby](https://kinkinxd12.github.io/El-Valle-Wiki/#recorrido) · Encuentra a los 16 vecinos por sus puestos y los lugares que los rodean.
 - [Álbum de leyendas](https://kinkinxd12.github.io/El-Valle-Wiki/#tema13) · 60 historias en siete capítulos, con pistas que puedes abrir una por una.
 - [Recuerdos y precios](https://kinkinxd12.github.io/El-Valle-Wiki/#recuerdos) · Descubre qué hace cada objeto antes de enviarlo al cajón.
 - [Las cuatro fiestas](https://kinkinxd12.github.io/El-Valle-Wiki/#plaza) · Prepara tus entregas y reúne las reliquias de las estaciones.
