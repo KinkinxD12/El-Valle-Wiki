@@ -2,6 +2,16 @@
 
 [**Abrir la wiki de El Valle**](https://kinkinxd12.github.io/El-Valle-Wiki/)
 
-Guía de supervivencia Vanilla++ en español. Consulta las recetas ilustradas, el calendario de cultivos, los comerciantes y la aventura del End. También puedes descargar index.html para leerla sin conexión.
+Guía de supervivencia Vanilla++ en español. Encontrarás recetas ilustradas, calendarios, tiendas, rutas de exploración y las historias de los vecinos.
 
-Guía comunitaria independiente. Minecraft es propiedad de Mojang y Microsoft.
+## Una noche en el Valle
+
+- [Álbum de leyendas](https://kinkinxd12.github.io/El-Valle-Wiki/#tema13) · 60 historias en siete capítulos, con pistas que puedes abrir una por una.
+- [Recuerdos y precios](https://kinkinxd12.github.io/El-Valle-Wiki/#recuerdos) · Descubre qué hace cada objeto antes de enviarlo al cajón.
+- [Las cuatro fiestas](https://kinkinxd12.github.io/El-Valle-Wiki/#plaza) · Prepara tus entregas y reúne las reliquias de las estaciones.
+- [El monumento de la plaza](https://kinkinxd12.github.io/El-Valle-Wiki/#crepusculo) · Una invitación para explorar en compañía.
+- [La bóveda de jade](https://kinkinxd12.github.io/El-Valle-Wiki/#aurora) · Dos noches de invierno para salir de pesca.
+
+El cuaderno guarda tus marcas en el navegador. Para consultar el progreso de tu personaje, abre `/secretos` en el juego. También puedes descargar `index.html` y leer la guía sin conexión.
+
+Guía comunitaria independiente. Minecraft pertenece a Mojang y Microsoft.
